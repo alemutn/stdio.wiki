@@ -1,8 +1,8 @@
-[**stdio**](../README.md) • **Docs**
+[**stdio**](README) • **Docs**
 
 ***
 
-[stdio](../globals.md) / FileDescriptor
+[stdio](globals) / FileDescriptor
 
 # Interface: FileDescriptor
 

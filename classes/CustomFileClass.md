@@ -1,8 +1,8 @@
-[**stdio**](wiki/README) • **Docs**
+[**stdio**](README) • **Docs**
 
 ***
 
-[stdio](wiki/globals) / CustomFileClass
+[stdio](globals) / CustomFileClass
 
 # Class: CustomFileClass
 
@@ -12,13 +12,13 @@ Represents a file object for opening, reading, writing, and closing files.
 
 ### new CustomFileClass()
 
-> **new CustomFileClass**(): [`CustomFileClass`](wiki/CustomFileClass)
+> **new CustomFileClass**(): [`CustomFileClass`](CustomFileClass)
 
 Creates a new File object with an empty descriptor.
 
 #### Returns
 
-[`CustomFileClass`](wiki/CustomFileClass)
+[`CustomFileClass`](CustomFileClass)
 
 #### Defined in
 
@@ -58,7 +58,7 @@ Opens a file with the specified path and mode.
 
 The path to the file to open.
 
-• **mode**: [`FileOpenMethod`](wiki/FileOpenMethod)
+• **mode**: [`FileOpenMethod`](FileOpenMethod)
 
 The mode in which to open the file ("r" for read, "w" for write, etc.).
 

@@ -1,8 +1,8 @@
-[**stdio**](../README.md) • **Docs**
+[**stdio**](README) • **Docs**
 
 ***
 
-[stdio](../globals.md) / FileOpException
+[stdio](globals) / FileOpException
 
 # Class: FileOpException
 
@@ -14,13 +14,13 @@
 
 ### new FileOpException()
 
-> **new FileOpException**(`path`, `op`, `description`, `origError`?): [`FileOpException`](FileOpException.md)
+> **new FileOpException**(`path`, `op`, `description`, `origError`?): [`FileOpException`](FileOpException)
 
 #### Parameters
 
 • **path**: `string`
 
-• **op**: [`OPERATIONS`](../enumerations/OPERATIONS.md)
+• **op**: [`OPERATIONS`](OPERATIONS)
 
 • **description**: `string`
 
@@ -28,7 +28,7 @@
 
 #### Returns
 
-[`FileOpException`](FileOpException.md)
+[`FileOpException`](FileOpException)
 
 #### Overrides
 

@@ -1,8 +1,8 @@
-[**stdio**](../README.md) • **Docs**
+[**stdio**](READMEd) • **Docs**
 
 ***
 
-[stdio](../globals.md) / FileOpenMethod
+[stdio](globals) / FileOpenMethod
 
 # Type Alias: FileOpenMethod
 

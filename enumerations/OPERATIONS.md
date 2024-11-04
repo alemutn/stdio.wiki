@@ -1,8 +1,8 @@
-[**stdio**](../README.md) • **Docs**
+[**stdio**](README) • **Docs**
 
 ***
 
-[stdio](../globals.md) / OPERATIONS
+[stdio](globals) / OPERATIONS
 
 # Enumeration: OPERATIONS
 
