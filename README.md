@@ -1,4 +1,4 @@
-**stdio** • [**Docs**](globals.md)
+**stdio** • [**Docs**](globals)
 
 ***
 
