@@ -1,4 +1,4 @@
-[**stdio**](README.md) • **Docs**
+[**stdio**](README) • **Docs**
 
 ***
 
