@@ -6,8 +6,7 @@ Welcome to the documentation for *Stdio* project! This wiki provides detailed in
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [API Reference](#api-reference)
-- [Contributing](#contributing)
+- [Code Reference](#api-reference)
 
 ## Introduction
 
@@ -94,9 +93,9 @@ async function readFile() {
   
 ```
 
-## API Reference
+## Code Reference
 
-The API reference documentation can be found in the following pages:
+The Code reference documentation can be found in the following pages:
 
 - [Stdio Docs](index.html)
 
