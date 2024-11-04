@@ -98,9 +98,5 @@ async function readFile() {
 
 The API reference documentation can be found in the following pages:
 
-- [Stdio Docs](Stdio-Docs.md)
-- [Classes](classes/index.md)
-- [Interfaces](interfaces/index.md)
-- [Enums](enums/index.md)
-- [Types](types/index.md)
+- [Stdio Docs](index.html)
 
