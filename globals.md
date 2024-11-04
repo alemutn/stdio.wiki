@@ -6,17 +6,17 @@
 
 ## Enumerations
 
-- [OPERATIONS](enumerations/OPERATIONS.md)
+- [OPERATIONS](wiki/OPERATIONS)
 
 ## Classes
 
-- [CustomFileClass](classes/CustomFileClass.md)
-- [FileOpException](classes/FileOpException.md)
+- [CustomFileClass](wiki/CustomFileClass)
+- [FileOpException](wiki/FileOpException)
 
 ## Interfaces
 
-- [FileDescriptor](interfaces/FileDescriptor.md)
+- [FileDescriptor](wiki/FileDescriptor)
 
 ## Type Aliases
 
-- [FileOpenMethod](type-aliases/FileOpenMethod.md)
+- [FileOpenMethod](wiki/FileOpenMethod)
