@@ -97,5 +97,5 @@ async function readFile() {
 
 The Code reference documentation can be found in the following pages:
 
-- [Stdio Docs](index.html)
+- [Stdio Docs](wiki/index.html)
 
